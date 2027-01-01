@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.vite/
+/frontend/package-lock.json
+
+# Runtime data
+books/*
+!books/.gitkeep
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Env & editor
+.env
+.env.local
+.DS_Store
+.vscode/
+.idea/
