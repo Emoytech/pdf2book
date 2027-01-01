@@ -185,3 +185,8 @@ When configured, the **Optional LLM cleanup** checkbox in the upload panel becom
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
+## Credits
+
+- Built with Google Antigravity (model Gemini Helium)
